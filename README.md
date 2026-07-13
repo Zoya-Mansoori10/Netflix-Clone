@@ -15,11 +15,6 @@
   
   <h3>✨ A Fully Responsive Netflix UI Clone Built with Pure HTML, CSS & JavaScript ✨</h3>
   
-  [🚀 Live Demo](https://Zoya-Mansoori10.github.io/Netflix-Clone) • 
-  [📖 Documentation](#-documentation) • 
-  [🐛 Report Bug](https://github.com/Zoya-Mansoori10/Netflix-Clone/issues) • 
-  [💡 Request Feature](https://github.com/Zoya-Mansoori10/Netflix-Clone/issues)
-  
 </div>
 
 ---
