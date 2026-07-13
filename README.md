@@ -11,7 +11,7 @@
   [![Forks](https://img.shields.io/github/forks/Zoya-Mansoori10/Netflix-Clone)](https://github.com/Zoya-Mansoori10/Netflix-Clone/network/members)
 
   <br>
-  <img src="https://via.placeholder.com/800x400/e50914/ffffff?text=Netflix+Clone+Preview" alt="Netflix Clone Banner" width="800">
+  
   
   <h3>✨ A Fully Responsive Netflix UI Clone Built with Pure HTML, CSS & JavaScript ✨</h3>
   
